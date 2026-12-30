@@ -1,0 +1,16 @@
+node_modules
+.next
+.cache
+.npm-cache
+.env*
+!.env.example
+*.db*
+*.sqlite*
+*.tsbuildinfo
+*.p12
+*.pem
+*.cer
+*.pkpass
+next-env.d.ts
+.vercel
+.DS_Store
